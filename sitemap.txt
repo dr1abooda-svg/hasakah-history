@@ -13,6 +13,7 @@ https://dr1abooda-svg.github.io/hasakah-history/article-survey-poidebard.html
 https://dr1abooda-svg.github.io/hasakah-history/article-hasakah-directory-1952.html
 https://dr1abooda-svg.github.io/hasakah-history/article-khabur-nahiyas-1952.html
 https://dr1abooda-svg.github.io/hasakah-history/article-dajla-qamishli-1952.html
+https://dr1abooda-svg.github.io/hasakah-history/article-dajla-seats-1930-1952.html
 https://dr1abooda-svg.github.io/hasakah-history/sources.html
 https://dr1abooda-svg.github.io/hasakah-history/source-tell-encyclopedia.html
 https://dr1abooda-svg.github.io/hasakah-history/source-khabur-encyclopedia.html
@@ -35,6 +36,7 @@ https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-ras-ain.html
 https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-shadadi.html
 https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-dajla.html
 https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-qamishli.html
+https://dr1abooda-svg.github.io/hasakah-history/source-jazira-order-sader.html
 https://dr1abooda-svg.github.io/hasakah-history/questions.html
 https://dr1abooda-svg.github.io/hasakah-history/question-makrizi.html
 https://dr1abooda-svg.github.io/hasakah-history/question-road-crossing.html
@@ -42,6 +44,7 @@ https://dr1abooda-svg.github.io/hasakah-history/question-order-number.html
 https://dr1abooda-svg.github.io/hasakah-history/question-housing-location.html
 https://dr1abooda-svg.github.io/hasakah-history/question-gazette-1952.html
 https://dr1abooda-svg.github.io/hasakah-history/question-map-margin.html
+https://dr1abooda-svg.github.io/hasakah-history/question-dajla-seat-transfer.html
 https://dr1abooda-svg.github.io/hasakah-history/library.html
 https://dr1abooda-svg.github.io/hasakah-history/compare.html
 https://dr1abooda-svg.github.io/hasakah-history/memory.html
