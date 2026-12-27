@@ -246,35 +246,53 @@ function contributions() {
 function atlas() {
   const canvas = byId('atlas');
   if (!canvas) return;
-  const places = window.archivePlaces;
+  const { places, rivers } = window.archiveGeography;
   const context = canvas.getContext('2d');
   const place = byId('map-place');
   const period = byId('map-period');
+  const extent = byId('map-extent');
   const ticks = [];
   function draw() {
     if (!context) return;
     const { width, height } = canvas;
     context.fillStyle = '#e5efea';
     context.fillRect(0, 0, width, height);
-    const bounds = [39.9, 35.05, 41.42, 37.35];
+    const local = extent.value === 'local';
+    const bounds = local ? [40.675, 36.452, 40.815, 36.552] : [39.9, 35.05, 41.42, 37.35];
     const x = (lon) => 48 + (lon - bounds[0]) / (bounds[2] - bounds[0]) * (width - 96);
     const y = (lat) => height - 44 - (lat - bounds[1]) / (bounds[3] - bounds[1]) * (height - 88);
     context.strokeStyle = '#b1c5bf';
     context.fillStyle = '#496165';
     context.textAlign = 'center';
     context.font = '16px Tahoma';
-    for (const lon of [40, 40.5, 41]) {
+    for (const lon of local ? [40.70, 40.74, 40.78] : [40, 40.5, 41]) {
       context.beginPath(); context.moveTo(x(lon), 35); context.lineTo(x(lon), height - 33); context.stroke();
       context.fillText(String(lon) + '°', x(lon), height - 10);
     }
-    for (const lat of [35.5, 36, 36.5, 37]) {
+    for (const lat of local ? [36.47, 36.5, 36.53] : [35.5, 36, 36.5, 37]) {
       context.beginPath(); context.moveTo(48, y(lat)); context.lineTo(width - 48, y(lat)); context.stroke();
       context.fillText(String(lat) + '°', 28, y(lat) + 5);
     }
+    context.save();
+    context.beginPath();
+    context.rect(48, 44, width - 96, height - 88);
+    context.clip();
+    context.lineWidth = local ? 3 : 2;
+    context.strokeStyle = '#287697';
+    for (const { geometry } of rivers) {
+      context.beginPath();
+      for (const [i, [lon, lat]] of geometry.coordinates.entries()) {
+        if (i === 0) context.moveTo(x(lon), y(lat));
+        else context.lineTo(x(lon), y(lat));
+      }
+      context.stroke();
+    }
+    context.restore();
     ticks.length = 0;
     for (const [id, name, , lat, lon] of places) {
       const chosen = id === place.value;
       const px = x(lon), py = y(lat);
+      if (px < 48 || px > width - 48 || py < 44 || py > height - 44) continue;
       ticks.push([id, px, py]);
       context.fillStyle = chosen ? '#8d5e14' : '#125e59';
       context.beginPath(); context.arc(px, py, chosen ? 9 : 6, 0, 2 * Math.PI); context.fill();
@@ -303,8 +321,12 @@ function atlas() {
       filter();
     }
   });
-  place.addEventListener('change', filter);
+  place.addEventListener('change', () => {
+    if (place.value && place.value !== 'unplaced') extent.value = place.value === 'hasakah' ? 'local' : 'regional';
+    filter();
+  });
   period.addEventListener('change', filter);
+  extent.addEventListener('change', draw);
   filter();
 }
 document.addEventListener('DOMContentLoaded', () => {

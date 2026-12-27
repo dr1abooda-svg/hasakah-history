@@ -10,6 +10,9 @@ https://dr1abooda-svg.github.io/hasakah-history/article-map-sheet-hassetche.html
 https://dr1abooda-svg.github.io/hasakah-history/article-excavation-image.html
 https://dr1abooda-svg.github.io/hasakah-history/article-administrative-units.html
 https://dr1abooda-svg.github.io/hasakah-history/article-survey-poidebard.html
+https://dr1abooda-svg.github.io/hasakah-history/article-hasakah-directory-1952.html
+https://dr1abooda-svg.github.io/hasakah-history/article-khabur-nahiyas-1952.html
+https://dr1abooda-svg.github.io/hasakah-history/article-dajla-qamishli-1952.html
 https://dr1abooda-svg.github.io/hasakah-history/sources.html
 https://dr1abooda-svg.github.io/hasakah-history/source-tell-encyclopedia.html
 https://dr1abooda-svg.github.io/hasakah-history/source-khabur-encyclopedia.html
@@ -25,6 +28,13 @@ https://dr1abooda-svg.github.io/hasakah-history/source-ocha-boundaries.html
 https://dr1abooda-svg.github.io/hasakah-history/source-citadel-2009.html
 https://dr1abooda-svg.github.io/hasakah-history/source-dillemann.html
 https://dr1abooda-svg.github.io/hasakah-history/source-syria-atlas.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-rename.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-hasakah.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-khabur.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-ras-ain.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-shadadi.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-dajla.html
+https://dr1abooda-svg.github.io/hasakah-history/source-admin1952-qamishli.html
 https://dr1abooda-svg.github.io/hasakah-history/questions.html
 https://dr1abooda-svg.github.io/hasakah-history/question-makrizi.html
 https://dr1abooda-svg.github.io/hasakah-history/question-road-crossing.html
