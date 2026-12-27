@@ -88,6 +88,7 @@ figcaption span { display: block; }
 table { border-collapse: collapse; width: 100%; }
 caption { text-align: start; padding-block-end: .4rem; color: var(--muted); }
 td, th { border: 1px solid var(--rule); padding: .4rem .65rem; text-align: start; overflow-wrap: anywhere; }
+.bridge-table th:first-child { white-space: nowrap; }
 thead, tfoot { background: var(--tide); }
 tfoot { font-weight: 650; }
 .filters { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin-block: 1.2rem; }
