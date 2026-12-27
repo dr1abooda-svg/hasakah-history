@@ -95,6 +95,15 @@ tfoot { font-weight: 650; }
 .result-count { color: var(--muted); }
 .why { color: var(--water); }
 .map-panel canvas { width: 100%; height: auto; display: block; background: var(--tide); border: 1px solid var(--rule); }
+.water-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-block: 1rem 2rem; }
+.water-maps figure, .water-maps h2 { margin: 0; }
+.water-maps h2 { margin-block-end: .55rem; }
+.water-legend { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 0; list-style: none; }
+.line-key { display: inline-block; width: 2rem; vertical-align: middle; border-block-start: 3px solid; }
+.line-key.khabur { color: #136588; }
+.line-key.jaghjagh { color: #8b5016; border-block-start-style: dashed; }
+.map-control { display: inline-flex; align-items: center; gap: .45rem; font-weight: 650; }
+.map-control input { width: auto; margin: 0; }
 .timeline, .batch-list { padding-inline-start: 0; list-style: none; }
 .timeline li { border-block-start: 1px solid var(--rule); display: grid; grid-template-columns: minmax(5rem, 9rem) 1fr; gap: .7rem; padding-block: .68rem; }
 .timeline time { color: var(--water); direction: ltr; text-align: start; }
@@ -116,6 +125,7 @@ tfoot { font-weight: 650; }
 
 @media (max-width: 57rem) {
   .reading, .atlas-layout { grid-template-columns: 1fr; gap: 1rem; }
+  .water-maps { grid-template-columns: 1fr; }
   .featured { grid-template-columns: 1fr; }
 }
 @media (max-width: 41rem) {
